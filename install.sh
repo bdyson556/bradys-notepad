@@ -21,8 +21,8 @@ cat <<EOF
 Add these lines to ~/.bashrc if they aren't there yet, then run: source ~/.bashrc
 
   export NOTES_HOME="/path/to/your/notes"      # folder that holds log/
-  export JOURNAL_EDITOR="nano"                 # optional; nano is the default
   alias j="$REPO_DIR/bin/journal-entry.sh"
 
 To start a new notes folder, copy templates/notes-CLAUDE.md into it as CLAUDE.md.
+Entries open in Obsidian, so open the notes folder (or a parent of it) as a vault.
 EOF
